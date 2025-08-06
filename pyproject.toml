@@ -1,0 +1,31 @@
+[project]
+name = "guitar-chord-generator"
+version = "0.1.0"
+description = "A simple Python/PyQt app to generate guitar chords."
+authors = [
+    { name="Dré", email="talldragon@hotmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "PyQt6",
+    "pytest",
+    "behave",
+    "black",
+    "flake8",
+    "mypy",
+    "isort"
+]
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-ra -q"
+testpaths = [
+    "tests/unit",
+    "tests/integration"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
